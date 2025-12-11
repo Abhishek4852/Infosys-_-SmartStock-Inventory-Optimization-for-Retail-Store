@@ -1,6 +1,3 @@
-Here is your **complete, clean, copy-paste-ready `README.md`** with **three image placeholders** exactly as you requested (Landing Page, Dashboard, Gemini Suggestion).
-
----
 
 # 📦 Infosys SmartStock — AI-Driven Inventory Optimization
 
@@ -13,15 +10,13 @@ This project blends **Machine Learning**, **Generative AI**, and a **Flask web a
 
 ## 📌 Project Demo Images
 
-(Add your actual image links in place of the placeholders)
-
 ### 🖼️ Landing Page
 
-`![Landing Page](ADD_YOUR_IMAGE_LINK_HERE)`
+![Landing Page](landing page.png)
 
 ### 📊 Input From user
 
-`![Input fields](ADD_YOUR_IMAGE_LINK_HERE)`
+![Input fields](input fields.png)
 
 ### 📊 Dashboard (Prediction + Charts)
 
@@ -29,7 +24,7 @@ This project blends **Machine Learning**, **Generative AI**, and a **Flask web a
 
 ### 🤖 Gemini AI Summary Section
 
-`![Gemini Suggestion](ADD_YOUR_IMAGE_LINK_HERE)`
+`![Gemini Suggestion](Dashboard.png)`
 
 ---
 
