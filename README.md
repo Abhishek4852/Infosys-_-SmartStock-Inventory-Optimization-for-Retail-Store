@@ -11,20 +11,24 @@ This project blends **Machine Learning**, **Generative AI**, and a **Flask web a
 ## 📌 Project Demo Images
 
 ### 🖼️ Landing Page
+<img width="1470" height="836" alt="landing page" src="https://github.com/user-attachments/assets/1a4c40d5-4fa3-40e4-b4f0-27a2fd6dc834" />
 
-![Landing Page](landing page.png)
+
 
 ### 📊 Input From user
+<img width="1394" height="787" alt="input fields" src="https://github.com/user-attachments/assets/a618c157-f200-4009-99c6-9f964f9e22b9" />
 
-![Input fields](input fields.png)
+
 
 ### 📊 Dashboard (Prediction + Charts)
+<img width="1470" height="836" alt="Dashboard" src="https://github.com/user-attachments/assets/bc412138-0cbf-4841-b6d1-8149e4b90a20" />
 
-`![Dashboard](ADD_YOUR_IMAGE_LINK_HERE)`
+
 
 ### 🤖 Gemini AI Summary Section
+<img width="1470" height="835" alt="Gemini suggestion" src="https://github.com/user-attachments/assets/afff3a51-83b3-4716-a7f6-5ecca034c45e" />
 
-`![Gemini Suggestion](Dashboard.png)`
+
 
 ---
 
@@ -238,11 +242,3 @@ SmartStock/
 MCA (5-Year)
 IIPS, DAVV, Indore
 
----
-
-If you want, I can also prepare:
-✅ A beautiful project **presentation PPT**
-✅ A polished **project report PDF**
-✅ GitHub repository formatting
-
-Just tell me!
